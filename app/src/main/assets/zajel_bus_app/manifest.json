@@ -1,0 +1,21 @@
+{
+  "name": "فواتير باص الزاجل",
+  "short_name": "باص الزاجل",
+  "description": "تطبيق لإضافة فواتير باص الزاجل وحساب المدخول والمصاريف والصافي تلقائياً.",
+  "start_url": "index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "dir": "rtl",
+  "lang": "ar",
+  "background_color": "#f6fbf8",
+  "theme_color": "#00533d",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
